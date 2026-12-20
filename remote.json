@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "river-publisher": {
+      "type": "http",
+      "url": "https://post.riverproduction.ru/mcp"
+    }
+  }
+}
