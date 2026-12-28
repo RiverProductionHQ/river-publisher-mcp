@@ -2,7 +2,9 @@
 
 [Русский](README.ru.md) · [Download ZIP](https://github.com/RiverProductionHQ/river-publisher-mcp/archive/refs/heads/main.zip)
 
-Connect your AI assistant to River Publisher or try four local tools to plan a campaign without an account.
+[River Publisher](https://riverproduction.ru/produkty/river-publisher/en/) is River Production’s web app for video clipping and social media scheduling on VK, Telegram and MAX. This repository helps AI assistants plan posts.
+
+For example, publishing three clips to two channels takes six placements. Use `river_local_calendar` to plan the slots and `river_local_campaign_link` to label links by channel. The four local tools work without a River account. Connecting to the hosted service and scheduling a real post require separate permissions.
 
 ## Connect a River Publisher account
 

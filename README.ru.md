@@ -2,7 +2,9 @@
 
 [English](README.md) · [Скачать ZIP](https://github.com/RiverProductionHQ/river-publisher-mcp/archive/refs/heads/main.zip)
 
-Подключи ИИ к River Publisher или попробуй четыре инструмента планирования без аккаунта.
+[River Publisher («Ривер Паблишер»)](https://riverproduction.ru/produkty/river-publisher/) — сервис нарезки видео и автопостинга в ВК, Telegram и MAX от River Production. В этом репозитории есть инструменты для работы с ИИ-ассистентом.
+
+Например, из интервью получились три клипа. Если каждый выйдет в двух каналах, это шесть размещений. Составь расписание через `river_local_calendar` и добавь к ссылкам метки каналов через `river_local_campaign_link`. Все четыре локальных инструмента работают без аккаунта. Подключение кабинета и постановка настоящего поста в очередь требуют отдельных разрешений.
 
 ## Подключить свой River Publisher
 
